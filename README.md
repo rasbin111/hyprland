@@ -125,6 +125,10 @@ newgrp docker
 docker info
 ```
 
+20. Pavucontrol - Audio control setup(for pipewire)
+```bash
+sudo pacman -S pavucontrol
+```
 
 
 # Setup
